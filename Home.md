@@ -7,7 +7,7 @@ Welcome to the WebDev wiki!
 
 #### Fundamentals
 <ul>
- <li></li>
-<li></li>
-
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
 </ul>
